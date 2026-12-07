@@ -60,4 +60,4 @@ namespace RustPlusDesk.Models
     }
 }
  
-// cleanup: minor code tweak
+// note: verified compatibility check
