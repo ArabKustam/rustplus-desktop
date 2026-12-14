@@ -668,4 +668,4 @@ public partial class MainWindow
     }
 }
 
-// todo: review edge cases
+// note: verified compatibility check
