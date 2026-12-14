@@ -230,4 +230,3 @@ public partial class App : Application
         }
     }
 } 
-// perf: small loop optimization
