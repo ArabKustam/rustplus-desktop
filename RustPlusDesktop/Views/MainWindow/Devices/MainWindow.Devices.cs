@@ -1475,3 +1475,4 @@ private void DeviceRow_Click(object sender, MouseButtonEventArgs e)
     }
 }
 
+// todo: review edge cases
