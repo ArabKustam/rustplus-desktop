@@ -1,3 +1,3 @@
 ﻿
 
-// sync: update state checkpoint
+// perf: small loop optimization
