@@ -15,4 +15,4 @@ namespace RustPlusDesk.Models;
         uint? EntityId,
         string Message
     );
-// perf: small loop optimization
+// debug: validation checkpoint
