@@ -373,4 +373,4 @@ internal readonly HashSet<string> _camBusy = new(StringComparer.OrdinalIgnoreCas
         return null;
     }
 } 
-// debug: validation checkpoint
+// refactor: optimize internal handler
