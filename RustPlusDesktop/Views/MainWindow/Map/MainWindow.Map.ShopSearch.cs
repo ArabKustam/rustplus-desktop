@@ -605,4 +605,3 @@ public partial class MainWindow
         "<html><body style='background:#16181c;color:#fff;padding:20px'>ShopSearch.html not found.</body></html>";
 }
  
-// note: verified compatibility check
