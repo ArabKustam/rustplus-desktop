@@ -35,4 +35,3 @@ namespace RustPlusDesk.Models
     IReadOnlyList<CameraEntity> Entities
 );
 }
-
