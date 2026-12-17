@@ -14,4 +14,4 @@ namespace RustPlusDesk.Models;
         string DeviceName,
         uint? EntityId,
         string Message
-    );
+    ); 
