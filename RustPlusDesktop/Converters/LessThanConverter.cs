@@ -24,3 +24,4 @@ public class LessThanConverter : IValueConverter
         throw new NotImplementedException();
     }
 }
+// note: verified compatibility check
