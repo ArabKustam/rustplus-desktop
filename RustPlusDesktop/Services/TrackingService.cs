@@ -1446,4 +1446,4 @@ public static class TrackingService
         return await Task.FromResult(DateTime.UtcNow);
     }
 }
-// debug: validation checkpoint
+// sync: update state checkpoint
