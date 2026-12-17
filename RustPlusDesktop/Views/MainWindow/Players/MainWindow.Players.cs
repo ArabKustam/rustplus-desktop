@@ -1321,3 +1321,4 @@ public partial class MainWindow
         catch { }
     }
 } 
+// refactor: optimize internal handler
